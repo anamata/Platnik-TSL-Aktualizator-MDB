@@ -6,7 +6,7 @@ To nieoficjalne narzędzie, które zapisuje zmiany w bazie Płatnika. Działa na
 
 ## Jak użyć
 
-1. Kliknij [release](https://github.com/anamata/Platnik-TSL-Aktualizator-MDB/releases/download/plik/Platnik-TSL-Aktualizator.bat) na githubie i zapisz plik BAT.
+1. Kliknij [ostatni release](https://github.com/anamata/Platnik-TSL-Aktualizator-MDB/releases/latest/download/Platnik-TSL-Aktualizator.bat) na githubie i zapisz plik BAT.
 2. Zamknij Płatnika.
 3. Przeciągnij plik bazy .mdb na pobrany plik BAT. Możesz też uruchomić BAT dwuklikiem i wskazać bazę. Jeśli nie wiesz, który plik wybrać, zapytaj osobę opiekującą się Płatnikiem.
 4. Podaj hasło bazy. Jeśli baza nie ma hasła, naciśnij Enter. Przy pytaniu o adres ponownie naciśnij Enter, aby użyć domyślnego adresu.
