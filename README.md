@@ -1,6 +1,6 @@
 # Płatnik TSL Aktualizator
 
-Program zmienia adres listy zaufania (TSL) u ** wszystkich** płatników, którzy mają już takie ustawienie w lokalnej bazie ZUS Płatnika. Przydaje się, gdy Płatnik nie może pobrać listy ze starego adresu, w szczególności dla biur rachunkowych z wieloma płatnikami.
+Program zmienia adres listy zaufania (TSL) u **wszystkich** płatników, którzy mają już takie ustawienie w lokalnej bazie ZUS Płatnika. Przydaje się, gdy Płatnik nie może pobrać listy ze starego adresu, w szczególności dla biur rachunkowych z wieloma płatnikami.
 
 To nieoficjalne narzędzie, które zapisuje zmiany w bazie Płatnika. Działa na Windows 10 i 11 z lokalną bazą w pliku .mdb. Nie wymaga instalacji Microsoft Access ani połączenia z internetem.
 
