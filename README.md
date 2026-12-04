@@ -6,11 +6,12 @@ To nieoficjalne narzędzie, które zapisuje zmiany w bazie Płatnika. Działa na
 
 ## Jak użyć
 
-1. Otwórz [Platnik-TSL-Aktualizator.bat](Platnik-TSL-Aktualizator.bat) na GitHubie i kliknij **Download raw file**. Zamknij Płatnika.
-2. Przeciągnij plik bazy .mdb na pobrany plik BAT. Możesz też uruchomić BAT dwuklikiem i wskazać bazę. Jeśli nie wiesz, który plik wybrać, zapytaj osobę opiekującą się Płatnikiem.
-3. Podaj hasło bazy. Jeśli baza nie ma hasła, naciśnij Enter. Przy pytaniu o adres ponownie naciśnij Enter, aby użyć domyślnego adresu.
-4. Wybierz **A** lub naciśnij **Enter**, żeby sprawdzić bazę bez zapisu. Po analizie wrócisz do menu. Wybierz **Z**, żeby zapisać zmiany, albo **C** lub **Esc**, żeby zamknąć program. Program najpierw utworzy kopię zapasową obok bazy.
-5. Po komunikacie o pomyślnej weryfikacji otwórz Płatnika i zaktualizuj w nim listy TSL. Narzędzie zmienia ich adres. Pobranie list nadal odbywa się w Płatniku.
+1. Kliknij [release](https://github.com/anamata/Platnik-TSL-Aktualizator-MDB/releases/download/plik/Platnik-TSL-Aktualizator.bat) na githubie i zapisz plik BAT.
+2. Zamknij Płatnika.
+3. Przeciągnij plik bazy .mdb na pobrany plik BAT. Możesz też uruchomić BAT dwuklikiem i wskazać bazę. Jeśli nie wiesz, który plik wybrać, zapytaj osobę opiekującą się Płatnikiem.
+4. Podaj hasło bazy. Jeśli baza nie ma hasła, naciśnij Enter. Przy pytaniu o adres ponownie naciśnij Enter, aby użyć domyślnego adresu.
+5. Wybierz **A** lub naciśnij **Enter**, żeby sprawdzić bazę bez zapisu. Po analizie wrócisz do menu. Wybierz **Z**, żeby zapisać zmiany, albo **C** lub **Esc**, żeby zamknąć program. Program najpierw utworzy kopię zapasową obok bazy.
+6. Po komunikacie o pomyślnej weryfikacji otwórz Płatnika i zaktualizuj w nim listy TSL. Narzędzie zmienia ich adres. Pobranie list nadal odbywa się w Płatniku.
 
 ## Co zrobić w razie błędu
 
